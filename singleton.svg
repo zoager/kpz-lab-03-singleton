@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="674" height="589" viewBox="0 0 674 589">
+<title>Одинаки для бази даних, журналу й документів</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="triangle" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="white" stroke="#192941"/></marker><marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11" fill="none" stroke="#192941"/></marker></defs>
+<polyline points="516,138 516,230" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="516,338 516,430" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="390,65 155,65 155,230" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<polyline points="642,64 660,64 660,468 642,468" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<rect x="390" y="30" width="252" height="108" fill="#f3f7fc" stroke="#192941"/>
+<path d="M390 66h252" stroke="#192941"/>
+<text x="516" y="53" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">DbManager «singleton»</text>
+<text x="400" y="85" font-family="Segoe UI, sans-serif" font-size="13">− DbManager()</text>
+<text x="400" y="106" font-family="Segoe UI, sans-serif" font-size="13">+ Instance: DbManager {static}</text>
+<text x="400" y="127" font-family="Segoe UI, sans-serif" font-size="13">+ Describe(donor, recipient): string</text>
+<rect x="390" y="230" width="252" height="108" fill="#f3f7fc" stroke="#192941"/>
+<path d="M390 266h252" stroke="#192941"/>
+<text x="516" y="253" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">Logger «singleton»</text>
+<text x="400" y="285" font-family="Segoe UI, sans-serif" font-size="13">− Logger()</text>
+<text x="400" y="306" font-family="Segoe UI, sans-serif" font-size="13">+ Instance: Logger {static}</text>
+<text x="400" y="327" font-family="Segoe UI, sans-serif" font-size="13">+ Write(action)</text>
+<rect x="390" y="430" width="252" height="108" fill="#f3f7fc" stroke="#192941"/>
+<path d="M390 466h252" stroke="#192941"/>
+<text x="516" y="453" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">DocumentSaver «singleton»</text>
+<text x="400" y="485" font-family="Segoe UI, sans-serif" font-size="13">− DocumentSaver()</text>
+<text x="400" y="506" font-family="Segoe UI, sans-serif" font-size="13">+ Instance: DocumentSaver {static}</text>
+<text x="400" y="527" font-family="Segoe UI, sans-serif" font-size="13">+ Save(file, text, append)</text>
+<rect x="30" y="230" width="252" height="66" fill="#f3f7fc" stroke="#192941"/>
+<path d="M30 266h252" stroke="#192941"/>
+<text x="156" y="253" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">Sqlite</text>
+<text x="40" y="285" font-family="Segoe UI, sans-serif" font-size="13">+ Read(file, donor, recipient): bool</text>
+</svg>
